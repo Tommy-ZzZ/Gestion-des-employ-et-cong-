@@ -1,0 +1,88 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Admin- Gestion des congé</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/font-awesome.min.css">
+    <link rel="stylesheet" href="../assets/css/themify-icons.css">
+    <link rel="stylesheet" href="../assets/css/metisMenu.css">
+    <link rel="stylesheet" href="../assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="../assets/css/slicknav.min.css">
+    <link rel="stylesheet" href="../assets/css/typography.css">
+    <link rel="stylesheet" href="../assets/css/default-css.css">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <script src="../assets/js/vendor/modernizr-2.8.3.min.js"></script>
+</head>
+<body>
+    <div id="preloader"><div class="loader"></div></div>
+    <div class="page-container">
+        <div class="sidebar-menu">
+            <div class="sidebar-header"></div>
+            <div class="main-menu"><div class="menu-inner"></div></div>
+        </div>
+        <div class="main-content">
+            <div class="header-area">
+                <div class="row align-items-center">
+                    <div class="col-md-6 col-sm-8 clearfix"><div class="nav-btn pull-left"><span></span><span></span><span></span></div></div>
+                    <div class="col-md-6 col-sm-4 clearfix"><ul class="notification-area pull-right"></ul></div>
+                </div>
+            </div>
+            <div class="page-title-area">
+                <div class="row align-items-center">
+                    <div class="col-sm-6">
+                        <div class="breadcrumbs-area clearfix">
+                            <h4 class="page-title pull-left">Détails de la demande de congé</h4>
+                            <ul class="breadcrumbs pull-left">
+                                <li><a href="dashboard.html">Accueille</a></li>
+                                <li><span>Détails</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 clearfix"><div class="user-profile pull-right"></div></div>
+                </div>
+            </div>
+            <div class="main-content-inner">
+                <div class="row mt-5">
+                    <div class="col-lg-8">
+                        <div class="card">
+                            <div class="card-body">
+                                <h4 class="header-title mb-3">Informations sur la demande</h4>
+                                <table class="table table-bordered">
+                                    <tr><th>Matricule</th><td>EMP001</td></tr>
+                                    <tr><th>Nom</th><td>Jean Dupont</td></tr>
+                                    <tr><th>Email</th><td>jean.dupont@email.com</td></tr>
+                                    <tr><th>Type de congé</th><td>Congé annuel</td></tr>
+                                    <tr><th>Date de début</th><td>2026-05-10</td></tr>
+                                    <tr><th>Date de fin</th><td>2026-05-15</td></tr>
+                                    <tr><th>Motif</th><td>Repos personnel et voyage en famille.</td></tr>
+                                    <tr><th>Date de demande</th><td>2026-05-01</td></tr>
+                                    <tr><th>Status</th><td><span style="color:blue">En attente</span></td></tr>
+                                </table>
+                                <div id="successAlert" class="alert alert-success" style="display:none">Action effectuée avec succès !</div>
+                                <button class="btn btn-success mr-2" onclick="document.getElementById('successAlert').style.display='block';this.disabled=true;">Approuver</button>
+                                <button class="btn btn-danger" onclick="document.getElementById('successAlert').style.display='block';this.disabled=true;">Refuser</button>
+                                <a href="leave-history.html" class="btn btn-secondary ml-2">Retour</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer><div class="footer-area"><p>2026 | Gestion des Employés et Conger personnel PHP | Developed By Bankaiiiiiiiiiiii</p></div></footer>
+        </div>
+    </div>
+
+    <script src="../assets/js/vendor/jquery-2.2.4.min.js"></script>
+    <script src="../assets/js/popper.min.js"></script>
+    <script src="../assets/js/bootstrap.min.js"></script>
+    <script src="../assets/js/owl.carousel.min.js"></script>
+    <script src="../assets/js/metisMenu.min.js"></script>
+    <script src="../assets/js/jquery.slimscroll.min.js"></script>
+    <script src="../assets/js/jquery.slicknav.min.js"></script>
+    <script src="../assets/js/plugins.js"></script>
+    <script src="../assets/js/scripts.js"></script>
+    <script src="_sidebar.js"></script>
+    <script>checkAdminAuth(); renderSidebar('manage-leave'); renderAdminHeader();</script>
+</body></html>

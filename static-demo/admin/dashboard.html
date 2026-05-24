@@ -1,0 +1,251 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Admin- Gestion des congé</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/font-awesome.min.css">
+    <link rel="stylesheet" href="../assets/css/themify-icons.css">
+    <link rel="stylesheet" href="../assets/css/metisMenu.css">
+    <link rel="stylesheet" href="../assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="../assets/css/slicknav.min.css">
+    <link rel="stylesheet" href="https://www.amcharts.com/lib/3/plugins/export/export.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="../assets/css/typography.css">
+    <link rel="stylesheet" href="../assets/css/default-css.css">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <script src="../assets/js/vendor/modernizr-2.8.3.min.js"></script>
+</head>
+<body>
+    <div id="preloader"><div class="loader"></div></div>
+    <div class="page-container">
+        <div class="sidebar-menu">
+            <div class="sidebar-header"></div>
+            <div class="main-menu">
+                <div class="menu-inner"></div>
+            </div>
+        </div>
+        <div class="main-content">
+            <div class="header-area">
+                <div class="row align-items-center">
+                    <div class="col-md-6 col-sm-8 clearfix">
+                        <div class="nav-btn pull-left"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="col-md-6 col-sm-4 clearfix">
+                        <ul class="notification-area pull-right"></ul>
+                    </div>
+                </div>
+            </div>
+            <div class="page-title-area">
+                <div class="row align-items-center">
+                    <div class="col-sm-6">
+                        <div class="breadcrumbs-area clearfix">
+                            <h4 class="page-title pull-left">Tableau de Bord</h4>
+                            <ul class="breadcrumbs pull-left">
+                                <li><a href="dashboard.html">Accueille</a></li>
+                                <li><span>Admin tableau de bord</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 clearfix">
+                        <div class="user-profile pull-right"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="main-content-inner">
+                <div class="sales-report-area mt-5 mb-5">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="single-report mb-xs-30">
+                                <div class="s-report-inner pr--20 pt--30 mb-3">
+                                    <div class="icon"><i class="fa fa-briefcase"></i></div>
+                                    <div class="s-report-title d-flex justify-content-between">
+                                        <h4 class="header-title mb-0">Type de Congé disponible</h4>
+                                    </div>
+                                    <div class="d-flex justify-content-between pb-2">
+                                        <h1>5</h1>
+                                        <span>Type de Congé</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="single-report mb-xs-30">
+                                <div class="s-report-inner pr--20 pt--30 mb-3">
+                                    <div class="icon"><i class="fa fa-users"></i></div>
+                                    <div class="s-report-title d-flex justify-content-between">
+                                        <h4 class="header-title mb-0">Employée Enregistrer</h4>
+                                    </div>
+                                    <div class="d-flex justify-content-between pb-2">
+                                        <h1>12</h1>
+                                        <span>Employée Actif</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="single-report">
+                                <div class="s-report-inner pr--20 pt--30 mb-3">
+                                    <div class="icon"><i class="fa fa-th-large"></i></div>
+                                    <div class="s-report-title d-flex justify-content-between">
+                                        <h4 class="header-title mb-0">Poste Disponible</h4>
+                                    </div>
+                                    <div class="d-flex justify-content-between pb-2">
+                                        <h1>4</h1>
+                                        <span>Poste Employée</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <br>
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="single-report mb-xs-30">
+                                <div class="s-report-inner pr--20 pt--30 mb-3">
+                                    <div class="icon"><i class="fa fa-spinner"></i></div>
+                                    <div class="s-report-title d-flex justify-content-between">
+                                        <h4 class="header-title mb-0">Demandes en attente</h4>
+                                    </div>
+                                    <div class="d-flex justify-content-between pb-2">
+                                        <h1>3</h1>
+                                        <span>En attente</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="single-report mb-xs-30">
+                                <div class="s-report-inner pr--20 pt--30 mb-3">
+                                    <div class="icon"><i class="fa fa-times"></i></div>
+                                    <div class="s-report-title d-flex justify-content-between">
+                                        <h4 class="header-title mb-0">Demandes Refuser</h4>
+                                    </div>
+                                    <div class="d-flex justify-content-between pb-2">
+                                        <h1>2</h1>
+                                        <span>Refuser</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="single-report">
+                                <div class="s-report-inner pr--20 pt--30 mb-3">
+                                    <div class="icon"><i class="fa fa-check-square-o"></i></div>
+                                    <div class="s-report-title d-flex justify-content-between">
+                                        <h4 class="header-title mb-0">Demandes Approuver</h4>
+                                    </div>
+                                    <div class="d-flex justify-content-between pb-2">
+                                        <h1>7</h1>
+                                        <span>Approuver</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="card">
+                            <div class="card-body">
+                                <div class="d-sm-flex justify-content-between align-items-center">
+                                    <div class="trd-history-tabs">
+                                        <ul class="nav" role="tablist">
+                                            <li><a class="active" data-toggle="tab" href="dashboard.html" role="tab">List recent</a></li>
+                                        </ul>
+                                    </div>
+                                    <select class="custome-select border-0 pr-3">
+                                        <option selected>Dernier 24 heures</option>
+                                    </select>
+                                </div>
+                                <div class="single-table">
+                                    <div class="table-responsive">
+                                        <table class="table table-hover table-bordered table-striped progress-table text-center">
+                                            <thead class="text-uppercase">
+                                                <tr>
+                                                    <td>S.N</td>
+                                                    <td>Matricule</td>
+                                                    <td width="120">Nom</td>
+                                                    <td>Type de congé</td>
+                                                    <td>Date</td>
+                                                    <td>Status</td>
+                                                    <td></td>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td><b>1</b></td>
+                                                    <td>EMP001</td>
+                                                    <td><a href="employeeLeave-details.html">Jean Dupont</a></td>
+                                                    <td>Congé annuel</td>
+                                                    <td>2026-05-24</td>
+                                                    <td><span style="color:blue">En attente <i class="fa fa-spinner"></i></span></td>
+                                                    <td><a href="employeeLeave-details.html" class="btn btn-secondary btn-sm">Voir les details</a></td>
+                                                </tr>
+                                                <tr>
+                                                    <td><b>2</b></td>
+                                                    <td>EMP002</td>
+                                                    <td><a href="employeeLeave-details.html">Marie Claire</a></td>
+                                                    <td>Congé maladie</td>
+                                                    <td>2026-05-23</td>
+                                                    <td><span style="color:green">Approuver <i class="fa fa-check-square-o"></i></span></td>
+                                                    <td><a href="employeeLeave-details.html" class="btn btn-secondary btn-sm">Voir les details</a></td>
+                                                </tr>
+                                                <tr>
+                                                    <td><b>3</b></td>
+                                                    <td>EMP003</td>
+                                                    <td><a href="employeeLeave-details.html">Paul Martin</a></td>
+                                                    <td>Congé sans solde</td>
+                                                    <td>2026-05-22</td>
+                                                    <td><span style="color:red">Refuser <i class="fa fa-times"></i></span></td>
+                                                    <td><a href="employeeLeave-details.html" class="btn btn-secondary btn-sm">Voir les details</a></td>
+                                                </tr>
+                                                <tr>
+                                                    <td><b>4</b></td>
+                                                    <td>EMP004</td>
+                                                    <td><a href="employeeLeave-details.html">Sophie Leclerc</a></td>
+                                                    <td>Congé maternité</td>
+                                                    <td>2026-05-21</td>
+                                                    <td><span style="color:blue">En attente <i class="fa fa-spinner"></i></span></td>
+                                                    <td><a href="employeeLeave-details.html" class="btn btn-secondary btn-sm">Voir les details</a></td>
+                                                </tr>
+                                                <tr>
+                                                    <td><b>5</b></td>
+                                                    <td>EMP005</td>
+                                                    <td><a href="employeeLeave-details.html">Luc Fontaine</a></td>
+                                                    <td>Congé annuel</td>
+                                                    <td>2026-05-20</td>
+                                                    <td><span style="color:green">Approuver <i class="fa fa-check-square-o"></i></span></td>
+                                                    <td><a href="employeeLeave-details.html" class="btn btn-secondary btn-sm">Voir les details</a></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer><div class="footer-area"><p>2026 | Gestion des Employés et Conger personnel PHP | Developed By Bankaiiiiiiiiiiii</p></div></footer>
+        </div>
+    </div>
+    <script src="../assets/js/vendor/jquery-2.2.4.min.js"></script>
+    <script src="../assets/js/popper.min.js"></script>
+    <script src="../assets/js/bootstrap.min.js"></script>
+    <script src="../assets/js/owl.carousel.min.js"></script>
+    <script src="../assets/js/metisMenu.min.js"></script>
+    <script src="../assets/js/jquery.slimscroll.min.js"></script>
+    <script src="../assets/js/jquery.slicknav.min.js"></script>
+    <script src="../assets/js/plugins.js"></script>
+    <script src="../assets/js/scripts.js"></script>
+    <script src="_sidebar.js"></script>
+    <script>
+    checkAdminAuth();
+    renderSidebar('dashboard');
+    renderAdminHeader();
+    </script>
+</body>
+</html>

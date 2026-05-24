@@ -1,0 +1,143 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Congé pour les employées</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/font-awesome.min.css">
+    <link rel="stylesheet" href="../assets/css/themify-icons.css">
+    <link rel="stylesheet" href="../assets/css/metisMenu.css">
+    <link rel="stylesheet" href="../assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="../assets/css/slicknav.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.10.19/css/jquery.dataTables.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.10.18/css/dataTables.bootstrap4.min.css">
+    <link rel="stylesheet" href="../assets/css/typography.css">
+    <link rel="stylesheet" href="../assets/css/default-css.css">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <script src="../assets/js/vendor/modernizr-2.8.3.min.js"></script>
+</head>
+<body>
+    <div id="preloader"><div class="loader"></div></div>
+    <div class="page-container">
+        <div class="sidebar-menu">
+            <div class="sidebar-header"></div>
+            <div class="main-menu">
+                <div class="menu-inner">
+                    <nav>
+                        <ul class="metismenu" id="menu">
+                            <li id="nav-leave"><a href="leave.html" aria-expanded="true"><i class="ti-user"></i><span>Demande de congé</span></a></li>
+                            <li id="nav-history"><a href="leave-history.html" aria-expanded="true"><i class="ti-agenda"></i><span>Voir mon historique de congé</span></a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+        <div class="main-content">
+            <div class="header-area">
+                <div class="row align-items-center">
+                    <div class="col-md-6 col-sm-8 clearfix"><div class="nav-btn pull-left"><span></span><span></span><span></span></div></div>
+                    <div class="col-md-6 col-sm-4 clearfix"><ul class="notification-area pull-right"><li id="full-view"><i class="ti-fullscreen"></i></li><li id="full-view-exit"><i class="ti-zoom-out"></i></li></ul></div>
+                </div>
+            </div>
+            <div class="page-title-area">
+                <div class="row align-items-center">
+                    <div class="col-sm-6">
+                        <div class="breadcrumbs-area clearfix">
+                            <h4 class="page-title pull-left">Mon historique de congé</h4>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 clearfix">
+        <div class="user-profile pull-right">
+            <img class="avatar user-thumb" src="../assets/images/avatar.jpg" alt="avatar">
+            <h4 class="user-name dropdown-toggle" data-toggle="dropdown" id="empName">Employé <i class="fa fa-angle-down"></i></h4>
+            <div class="dropdown-menu">
+                <a class="dropdown-item" href="my-profile.html">Mon profil</a>
+                <a class="dropdown-item" href="logout.html">Déconnexion</a>
+            </div>
+        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="main-content-inner">
+                <div class="row">
+                    <div class="col-12 mt-5">
+                        <div class="card">
+                            <div class="card-body">
+                                <h4 class="header-title">Table historique de congé</h4>
+                                <div class="data-tables">
+                                    <table id="dataTable" class="table table-hover progress-table text-center">
+                                        <thead class="bg-light text-capitalize">
+                                            <tr>
+                                                <th>#</th>
+                                                <th width="150">Type</th>
+                                                <th>Motif</th>
+                                                <th>Date de debut</th>
+                                                <th>Date de Fin</th>
+                                                <th width="150">Date d'application</th>
+                                                <th width="120">Remarque de l'admin</th>
+                                                <th>Status</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>1</td>
+                                                <td>Congé annuel</td>
+                                                <td>Repos et voyage en famille</td>
+                                                <td>2026-05-10</td>
+                                                <td>2026-05-15</td>
+                                                <td>2026-05-01</td>
+                                                <td>Approved at 2026-05-02</td>
+                                                <td><span style="color:green">Approuver</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td>2</td>
+                                                <td>Congé maladie</td>
+                                                <td>Grippe saisonnière</td>
+                                                <td>2026-03-05</td>
+                                                <td>2026-03-07</td>
+                                                <td>2026-03-04</td>
+                                                <td>Pending</td>
+                                                <td><span style="color:blue">En attente</span></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer><div class="footer-area"><p>2026 | Gestion des Employés et Conger personnel PHP | Developed By Bankaiiiiiiiiiiii</p></div></footer>
+    </div>
+    <div class="offset-area"><div class="offset-close"><i class="ti-close"></i></div></div>
+
+    <script src="../assets/js/vendor/jquery-2.2.4.min.js"></script>
+    <script src="../assets/js/popper.min.js"></script>
+    <script src="../assets/js/bootstrap.min.js"></script>
+    <script src="../assets/js/owl.carousel.min.js"></script>
+    <script src="../assets/js/metisMenu.min.js"></script>
+    <script src="../assets/js/jquery.slimscroll.min.js"></script>
+    <script src="../assets/js/jquery.slicknav.min.js"></script>
+    <script src="https://cdn.datatables.net/1.10.19/js/jquery.dataTables.js"></script>
+    <script src="https://cdn.datatables.net/1.10.18/js/dataTables.bootstrap4.min.js"></script>
+    <script src="../assets/js/plugins.js"></script>
+    <script src="../assets/js/scripts.js"></script>
+    <script>
+    $(document).ready(function(){ if($('#dataTable').length) $('#dataTable').DataTable(); });
+    </script>
+
+    <script>
+    (function(){
+        if (!sessionStorage.getItem('emplogin')) window.location.href = '../index.html';
+        var emp = sessionStorage.getItem('emplogin') || 'Employé';
+        var el = document.getElementById('empName');
+        if(el) el.innerHTML = emp.split('@')[0] + ' <i class="fa fa-angle-down"></i>';
+        var nav = document.getElementById('nav-history');
+        if(nav) nav.classList.add('active');
+    })();
+    </script>
+
+</body></html>
